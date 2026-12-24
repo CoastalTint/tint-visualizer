@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Coastal Tint visualizer test</title>
+  <link rel="stylesheet" href="tint-visualizer.css">
+  <style>
+    body { margin: 0; background: #f4f1ea; font-family: Georgia, serif; }
+    header { position: sticky; top: 0; height: 70px; background: #1b3a4b; color: #fff; display: flex; align-items: center; padding: 0 16px; z-index: 20; }
+    main { padding: 16px; }
+    /* Hostile theme button style, to confirm widget CSS isolation */
+    button { background: hotpink; color: yellow; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <header>Coastal Tint · local test</header>
+  <main>
+    <div id="ct-tint-visualizer" data-quote-url="https://tintgrow.lovable.app/quote" data-sticky-top="70"></div>
+  </main>
+  <script type="module" src="tint-visualizer.js"></script>
+</body>
+</html>
